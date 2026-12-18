@@ -4,10 +4,17 @@
 <link rel="stylesheet" href="https://googleapis.com">
 
 <style>
-  /* Apply Delius to all headers and data cells */
+ /* Collapse double borders into a single line */
+  table {
+    border-collapse: collapse;
+  }
+
+  /* Apply Delius, borders, and light green background to all headers and data cells */
   th, td {
     font-family: 'Delius', cursive;
     padding: 10px;
+    border: 1px solid black;
+    background-color: #90EE90;
   }
 
   /* Make table headers bigger */
@@ -24,7 +31,6 @@
   .coloring {
     background-color: #90EE90;
   }
-
   tr.lighter {
     font-size: 20px;
     background-color: #8888AA;
